@@ -1,6 +1,6 @@
 <img src="./header.svg" width="100%" alt="Raushan Yadav, Academic Associate, IIM Ahmedabad">
 
-[LinkedIn](https://www.linkedin.com/in/raushanyadav) · [Email](mailto:raushanyadav1001@gmail.com) · [Linktree](https://linktr.ee/raushan_yadav)
+[LinkedIn](https://www.linkedin.com/in/raushanyadav) · [Email](mailto:raushany@iima.ac.in) · [Linktree](https://linktr.ee/raushan_yadav)
 
 <img src="./journey.svg" width="100%" alt="Career route: Prodigy InfoTech, TACO, IIT Kharagpur, Massive Earth, IIT Delhi, IIM Ahmedabad">
 
